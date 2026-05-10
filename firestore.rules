@@ -23,7 +23,7 @@ service cloud.firestore {
     }
 
     function isValidId(id) {
-      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-:]+$');
     }
 
     // Booking validation
@@ -37,29 +37,35 @@ service cloud.firestore {
              data.preferredDate is string && data.preferredDate.matches('^\\d{4}-\\d{2}-\\d{2}$') &&
              data.preferredTime is string &&
              data.dateTimeKey is string &&
-             data.status in ['Pending', 'Confirmed', 'Completed', 'Cancelled'];
+             data.status == 'Pending' &&
+             data.createdAt == request.time &&
+             data.updatedAt == request.time &&
+             data.id is string &&
+             (!('notes' in data) || data.notes is string);
     }
 
     match /bookings/{bookingId} {
       // Public can create bookings
       allow create: if isValidId(bookingId) && 
-                      isValidBooking(request.resource.data) &&
-                      request.resource.data.status == 'Pending';
+                      isValidBooking(request.resource.data);
       
       // Only admins can read, update, or delete
       allow read, update, delete: if isAdmin();
     }
 
     match /blockedSlots/{slotId} {
+      // Public can check if a slot is blocked
+      allow get: if true;
+      
       // Public can create a blocked slot as part of a transaction when booking
-      // Note: We check if it already exists in the code-side transaction, 
-      // but rules also protect against overwriting.
-      allow create: if isValidId(slotId) &&
+      // Admins can create slots with any status (e.g. rescheduling)
+      allow create: if (isValidId(slotId) &&
                       request.resource.data.dateTimeKey == slotId &&
-                      request.resource.data.status in ['Pending', 'Confirmed'];
+                      request.resource.data.status == 'Pending' &&
+                      request.resource.data.createdAt == request.time) || isAdmin();
       
       // Admins can manage blocked slots
-      allow read, update, delete: if isAdmin();
+      allow list, update, delete: if isAdmin();
     }
   }
 }
