@@ -38,7 +38,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg text-muted-text max-w-xl leading-relaxed font-medium">
-            Prime & Shine Windows helps homeowners across Toronto and surrounding areas enjoy cleaner, clearer windows with friendly service and careful attention to detail.
+            Prime & Shine Windows helps homeowners and businesses across Toronto and surrounding areas enjoy cleaner, clearer windows. Our primary focus is making residential homes sparkle, while also delivering premium, attentive cleaning for commercial properties.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-4">
@@ -61,7 +61,7 @@ export default function Hero() {
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-10">
             {[
-              "Simple & Friendly",
+              "Simple & Attentive",
               "Local Toronto",
               "Home Focused",
               "Pay After Cleaning"
@@ -103,7 +103,7 @@ export default function Hero() {
                 <Sparkles size={24} />
               </div>
               <div>
-                <p className="font-bold text-navy">Friendly Review</p>
+                <p className="font-bold text-navy">Verified Review</p>
                 <div className="flex gap-1 text-gold">
                   {[1,2,3,4,5].map(i => <Sparkles key={i} size={12} fill="currentColor" />) }
                 </div>

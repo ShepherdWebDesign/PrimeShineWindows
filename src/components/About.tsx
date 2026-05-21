@@ -38,15 +38,15 @@ export default function About() {
                 <span className="w-2 h-2 bg-rich-blue rounded-full" />
                 <span className="text-xs font-bold uppercase tracking-widest text-rich-blue">Our Story</span>
               </motion.div>
-              <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Friendly, Local, <br />And Reliable.</h2>
+              <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Caring, Local, <br />And Reliable.</h2>
               <p className="text-lg text-muted-text leading-relaxed">
-                Prime & Shine Windows was built on the foundation of providing Toronto homeowners with a friendly, worry-free window cleaning experience. We focus on meticulous detail and owner-operated care that ensures every window shines like new.
+                Prime & Shine Windows was built on the foundation of providing Toronto homeowners and business owners with a welcoming, worry-free window cleaning experience. While our primary specialty is highlighting the beauty of residential homes, we also deliver premium, neighbourly care for storefronts and office buildings.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
               {[
-                { icon: ShieldCheck, title: "Friendly Support", desc: "Real people, real service." },
+                { icon: ShieldCheck, title: "Personal Support", desc: "Real people, real service." },
                 { icon: Clock, title: "On-Time Service", desc: "We value your time." },
                 { icon: Heart, title: "Detail Oriented", desc: "No spot left behind." }
               ].map((item, i) => (

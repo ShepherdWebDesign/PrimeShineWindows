@@ -51,7 +51,7 @@ export default function Pricing() {
                   </li>
                   <li className="flex items-start gap-3 text-sm font-semibold text-navy/80">
                     <Check size={18} className="text-rich-blue shrink-0" /> 
-                    <span>Friendly inspection</span>
+                    <span>Thorough inspection</span>
                   </li>
                 </ul>
               </div>

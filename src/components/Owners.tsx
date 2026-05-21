@@ -16,7 +16,7 @@ export default function Owners() {
             <span className="w-2 h-2 bg-rich-blue rounded-full" />
             <span className="text-xs font-bold uppercase tracking-widest text-rich-blue">Meet the Owners</span>
           </motion.div>
-          <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Friendly Owners, <br />Personal Care</h2>
+          <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Approachable Owners, <br />Personal Care</h2>
           <p className="text-muted-text max-w-2xl leading-relaxed text-lg font-medium">
             We’re two local business owners who believe in honest work and building lasting relationships with our neighbors.
           </p>

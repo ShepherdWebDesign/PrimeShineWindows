@@ -15,7 +15,7 @@ export default function Reviews() {
             <span className="w-2 h-2 bg-rich-blue rounded-full" />
             <span className="text-xs font-bold uppercase tracking-widest text-rich-blue">Testimonials</span>
           </motion.div>
-          <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Friendly Reviews <br />Coming Soon</h2>
+          <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Customer Reviews <br />Coming Soon</h2>
           <p className="text-muted-text max-w-2xl leading-relaxed text-lg">
             Prime & Shine Windows is currently building its customer review portfolio. We're excited to share what our neighbors are saying about us soon!
           </p>

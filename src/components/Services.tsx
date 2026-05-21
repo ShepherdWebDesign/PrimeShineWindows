@@ -22,9 +22,9 @@ export default function Services() {
               className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-sky-blue"
             >
               <span className="w-2 h-2 bg-rich-blue rounded-full" />
-              <span className="text-xs font-bold uppercase tracking-widest text-rich-blue">Friendly Services</span>
+              <span className="text-xs font-bold uppercase tracking-widest text-rich-blue">Professional Services</span>
             </motion.div>
-            <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Simple, Friendly <br />Window Cleaning</h2>
+            <h2 className="text-4xl md:text-5xl font-display font-bold text-navy italic">Simple, Attentive <br />Window Cleaning</h2>
             <p className="text-muted-text text-lg leading-relaxed">
               We offer a clean and simple approach to making your windows shine. No corporate jargon, just honest work.
             </p>
